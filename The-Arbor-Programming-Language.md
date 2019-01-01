@@ -29,10 +29,10 @@ Arbor is still getting worked on. Currently, the syntax is still getting worked 
 - [x] Lexer - Lex main tokens (numbers, strings, words, etc. . .)
 - [x] Lexer - Lex reserved keywords 
 - [x] Parser - Parse main expression like imports and what not
-- [] Parser - Come up with and implement a way to denote JSX in a simple way
-- [] Parser - Parse Pattern matching syntax
-- [] Compiler - Compile Main expressions
-- [] Compiler - Compile Pattern Matching
-- [] Compiler - Compile JSX
+- [ ] Parser - Come up with and implement a way to denote JSX in a simple way
+- [ ] Parser - Parse Pattern matching syntax
+- [ ] Compiler - Compile Main expressions
+- [ ] Compiler - Compile Pattern Matching
+- [ ] Compiler - Compile JSX
 - [x] Compiler - Get all functions in a file
-- [] Compiler - Analyze immported files (potentially compiling them
+- [ ] Compiler - Analyze immported files (potentially compiling them
